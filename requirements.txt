@@ -1,1 +1,3 @@
-pyTelegramBotAPI
+pytelegrambotapi==4.16.0
+Flask==2.3.0
+requests==2.31.0
