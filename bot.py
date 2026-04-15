@@ -7,7 +7,7 @@ import time
 
 # ========== НАСТРОЙКИ ==========
 TOKEN = "8637628613:AAHA3B37aw9Fa_GzEqTGr-iYXPrscD9pNyA"
-ADMIN_ID = 123456789  # ЗАМЕНИТЕ НА ВАШ TELEGRAM ID
+ADMIN_ID = 5087688190  # ЗАМЕНИТЕ НА ВАШ TELEGRAM ID
 
 # Создаем Flask приложение (ОБЯЗАТЕЛЬНО!)
 app = Flask(__name__)
